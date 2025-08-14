@@ -1,0 +1,54 @@
+
+#comentarios na horizontal
+
+'''
+comentarios
+na
+vertical
+'''
+
+A = 20
+B = 'salve'
+C = 3.2
+
+'''
+print(type(B))
+print(type(C))
+print(type(A))
+'''
+
+Lista = [1,2,3,4]
+Lista[0] = "gato"
+print(Lista)
+print(len(Lista))
+print(type(Lista))
+print(Lista[0])
+
+
+Lista.append("aiaiaia")
+print(Lista)
+
+Lista.insert(-2,"uiuiui")
+print(Lista)
+
+Tupla = (5,6,7,8,9)
+print(Tupla)
+print(type(Tupla))
+
+idade = 18
+Dicionario = {"nome":"Lou","identidade":"abacaxi","idade":idade}
+print(Dicionario)
+print(Dicionario['idade'])
+print(len(Dicionario))
+print(type(Dicionario))
+
+if idade == 19 or idade<18: print("a idade é 18")
+else: print("a idade é diferente de 18")
+    
+    def soma():
+        b=10
+        return a+Bdef imc(peso, altura):
+        imc2 = peso/altura**2
+        print("O imc é: {imc2: .2f}")
+        
+    imc(56, 1.2)
